@@ -1,0 +1,3 @@
+{"miners":[{"uid":0,"quality":0.95},{"uid":1,"quality":0.8},{"uid":2,"quality":0.4},{"uid":3,"quality":0.35,"owner":"sybil-a"},{"uid":4,"quality":0.35,"owner":"sybil-a"},{"uid":5,"quality":0.35,"owner":"sybil-a"}],
+ "validators":[{"uid":0,"stake":100},{"uid":1,"stake":60,"kind":"copier"},{"uid":2,"stake":80,"kind":"colluding","target":5}],
+ "temperature":1.0,"seed":3,"emission_pool":1000}
